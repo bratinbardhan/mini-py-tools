@@ -11,9 +11,10 @@ GROUPS = {
 
 
 def organize(target_dir):
+    self_path = os.path.abspath(__file__)
     for name in os.listdir(target_dir):
-        path = os.path.join(target_dir, name)
-        if not os.path.isfile(path):
+        path = os.path.abspath(os.path.join(target_dir, name))
+        if not os.path.isfile(path) or path == self_path:
             continue
         ext = os.path.splitext(name)[1].lower()
         dest_folder = "others"
