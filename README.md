@@ -7,3 +7,5 @@ Small Python utility scripts:
 - `expense_sum.py` - group and sum a CSV of expenses
 - `text_stats.py` - line/word/char counter
 - `json_pretty.py` - format json files
+- `md_toc.py` - generate a Markdown table of contents
+- `batch_rename.py` - dry-run safe batch file renamer
